@@ -1,0 +1,20 @@
+{
+  "_comment": "Text for the banner. Edit, then run: python scripts/banner.py",
+  "rows": [
+    ["Subject", "Roberto Gallego"],
+    ["Role", "Backend Engineer · Applied AI"],
+    ["Status", "Software Engineer Intern @ DEKRA"],
+    ["Origin", "Málaga, Spain · Remote first (CET)"],
+    ["Education", "BSc Software Engineering · UMA"],
+    ["Open.Source", "LangChain · OpenTelemetry Go · jMetalPy"],
+    ["Core.Lang", "Python · Go · Java · TypeScript"],
+    ["Core.Backend", "FastAPI · Spring Boot · gRPC · REST"],
+    ["Core.AI", "LangChain · Local LLMs · smolagents"],
+    ["Core.Data", "PostgreSQL · MariaDB"],
+    ["Core.Infra", "Docker · Linux · OpenTelemetry"],
+    ["Core.Testing", "pytest · JUnit · Playwright"],
+    ["Languages", "Spanish (native) · English (C1)"],
+    ["Grid.Mail", "robertogallego004@gmail.com"],
+    ["Grid.LinkedIn", "/in/roberto-gallego-barbaran"]
+  ]
+}

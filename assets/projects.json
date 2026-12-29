@@ -6,8 +6,8 @@
       "description": "Autonomous financial-analyst agent (smolagents ReAct) with custom market-data tools, swappable LLM, pytest/ruff CI and a live Hugging Face demo."
     },
     {
-      "repo": "Bancosol",
-      "description": "University Spring MVC application for food-collection campaigns with role-based access control and JWT."
+      "repo": "ducado",
+      "description": "Offline-first personal finance PWA with serverless multi-device sync to the user's own Google Sheet."
     },
     {
       "repo": "roberto-gallego-portfolio",

@@ -6,7 +6,7 @@
     { "label": "Go", "value": 72 },
     { "label": "Java", "value": 74 },
     { "label": "TypeScript", "value": 62 },
-    { "label": "LangGraph", "value": 70 },
+    { "label": "LangChain", "value": 70 },
     { "label": "Docker", "value": 74 }
   ]
 }
